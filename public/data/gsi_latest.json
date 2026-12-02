@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:37:07.780697+00:00",
+  "generated_at": "2026-12-02T01:30:03.389445+00:00",
   "grids": {
     "ERCO": {
       "label": "ERCOT",
@@ -9,104 +9,22 @@
         30.5,
         -97.5
       ],
-      "gsi_mean": 0.485,
+      "gsi_mean": 0.5,
       "level": "MODERATE",
       "color": "#eab308",
       "zones": {
         "Houston": {
+          "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 29.76,
-          "lon": -95.37,
-          "grid_zone": "HOUSTON",
-          "gsi_historical": 0.684,
-          "gsi_current": 0.48,
-          "gsi_forecast": 0.48,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
-          "components": {
-            "temp_anomaly": 0.68,
-            "uhi": 0.64,
-            "reserve_margin": 0.754,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": 2.76,
-            "uhi_intensity_c": 8.4,
-            "current_temp_c": 14.7,
-            "forecast_max_c": 28.2,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              16.3,
-              21.9,
-              24.2,
-              26.2,
-              27.3,
-              28.2,
-              25.7
-            ],
-            "normal_c": 33.2,
-            "mean_temp_c": 36.0
-          }
+          "lon": -95.37
         },
         "Dallas": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 32.78,
-          "lon": -96.8,
-          "grid_zone": "NORTH",
-          "gsi_historical": 0.667,
-          "gsi_current": 0.46,
-          "gsi_forecast": 0.46,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
-          "components": {
-            "temp_anomaly": 0.69,
-            "uhi": 0.56,
-            "reserve_margin": 0.754,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": 2.83,
-            "uhi_intensity_c": 7.6,
-            "current_temp_c": 13.9,
-            "forecast_max_c": 22.6,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              15.3,
-              20.6,
-              21.5,
-              19.8,
-              21.8,
-              22.6,
-              22.5
-            ],
-            "normal_c": 33.6,
-            "mean_temp_c": 36.4
-          }
+          "lon": -96.8
         },
         "San Antonio": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
+          "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 29.42,
           "lon": -98.49
         },
@@ -125,58 +43,99 @@
         40.0,
         -77.5
       ],
-      "gsi_mean": 0.427,
+      "gsi_mean": 0.483,
       "level": "MODERATE",
       "color": "#eab308",
       "zones": {
         "Philadelphia": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 39.95,
-          "lon": -75.17
-        },
-        "Baltimore": {
-          "lat": 39.29,
-          "lon": -76.61,
-          "grid_zone": "BGE",
-          "gsi_historical": 0.523,
-          "gsi_current": 0.404,
-          "gsi_forecast": 0.404,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
+          "lon": -75.17,
+          "grid_zone": "PECO",
+          "gsi_historical": 0.559,
+          "gsi_current": 0.444,
+          "gsi_forecast": 0.444,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
           "level_curr": "MODERATE",
           "color_curr": "#eab308",
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.399,
-            "uhi": 0.79,
-            "reserve_margin": 0.375,
+            "temp_anomaly": 0.383,
+            "uhi": 0.7,
+            "reserve_margin": 0.586,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.79,
-            "uhi_intensity_c": 9.9,
-            "current_temp_c": 12.8,
-            "forecast_max_c": 18.4,
+            "temp_anomaly_c": 0.68,
+            "uhi_intensity_c": 9.0,
+            "current_temp_c": 3.9,
+            "forecast_max_c": 20.5,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              15.2,
-              8.2,
-              12.4,
-              15.6,
-              13.9,
-              18.4,
-              15.0
+              9.6,
+              9.6,
+              13.2,
+              13.7,
+              17.8,
+              14.7,
+              20.5
             ],
-            "normal_c": 28.4,
+            "normal_c": 29.0,
+            "mean_temp_c": 29.7
+          }
+        },
+        "Baltimore": {
+          "lat": 39.29,
+          "lon": -76.61,
+          "grid_zone": "BGE",
+          "gsi_historical": 0.566,
+          "gsi_current": 0.467,
+          "gsi_forecast": 0.467,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
+          "components": {
+            "temp_anomaly": 0.33,
+            "uhi": 0.79,
+            "reserve_margin": 0.586,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 0.31,
+            "uhi_intensity_c": 9.9,
+            "current_temp_c": 4.0,
+            "forecast_max_c": 20.6,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              9.9,
+              10.7,
+              14.9,
+              13.7,
+              19.6,
+              16.4,
+              20.6
+            ],
+            "normal_c": 28.9,
             "mean_temp_c": 29.2
           }
         },
@@ -184,93 +143,52 @@
           "lat": 41.88,
           "lon": -87.63,
           "grid_zone": "ComEd",
-          "gsi_historical": 0.546,
-          "gsi_current": 0.456,
-          "gsi_forecast": 0.456,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
+          "gsi_historical": 0.623,
+          "gsi_current": 0.519,
+          "gsi_forecast": 0.519,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
           "level_curr": "MODERATE",
           "color_curr": "#eab308",
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.299,
+            "temp_anomaly": 0.344,
             "uhi": 1.0,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.586,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.09,
+            "temp_anomaly_c": 0.41,
             "uhi_intensity_c": 17.3,
-            "current_temp_c": 3.2,
-            "forecast_max_c": 11.8,
+            "current_temp_c": 3.3,
+            "forecast_max_c": 12.5,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              3.3,
-              2.2,
-              11.2,
-              11.8,
-              11.2,
-              10.7,
-              8.2
+              6.4,
+              9.4,
+              12.2,
+              11.7,
+              12.5,
+              9.1,
+              5.9
             ],
-            "normal_c": 25.4,
+            "normal_c": 25.1,
             "mean_temp_c": 25.5
           }
         },
         "DC": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 38.91,
-          "lon": -77.04,
-          "grid_zone": "Pepco",
-          "gsi_historical": 0.435,
-          "gsi_current": 0.346,
-          "gsi_forecast": 0.346,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
-          "components": {
-            "temp_anomaly": 0.296,
-            "uhi": 0.56,
-            "reserve_margin": 0.375,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": 0.07,
-            "uhi_intensity_c": 7.6,
-            "current_temp_c": 12.6,
-            "forecast_max_c": 18.8,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              15.5,
-              7.9,
-              12.6,
-              16.3,
-              14.0,
-              18.8,
-              16.8
-            ],
-            "normal_c": 29.9,
-            "mean_temp_c": 30.0
-          }
+          "lon": -77.04
         }
       }
     },
@@ -282,9 +200,9 @@
         36.5,
         -119.5
       ],
-      "gsi_mean": 0.431,
-      "level": "MODERATE",
-      "color": "#eab308",
+      "gsi_mean": 0.571,
+      "level": "HIGH",
+      "color": "#f97316",
       "zones": {
         "Los Angeles": {
           "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
@@ -295,45 +213,45 @@
           "lat": 37.77,
           "lon": -122.42,
           "grid_zone": "PG&E",
-          "gsi_historical": 0.456,
-          "gsi_current": 0.456,
-          "gsi_forecast": 0.456,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
+          "gsi_historical": 0.658,
+          "gsi_current": 0.643,
+          "gsi_forecast": 0.643,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "HIGH",
+          "color_curr": "#f97316",
+          "level_fore": "HIGH",
+          "color_fore": "#f97316",
           "components": {
-            "temp_anomaly": 0.0,
+            "temp_anomaly": 0.051,
             "uhi": 1.0,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.996,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -2.95,
+            "temp_anomaly_c": -1.64,
             "uhi_intensity_c": 20.3,
-            "current_temp_c": 15.3,
-            "forecast_max_c": 15.5,
+            "current_temp_c": 13.3,
+            "forecast_max_c": 16.2,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              15.4,
-              15.1,
+              16.2,
+              16.2,
               15.5,
-              13.9,
-              13.2,
-              14.7,
-              13.5
+              14.5,
+              14.3,
+              13.3,
+              13.8
             ],
-            "normal_c": 22.2,
+            "normal_c": 20.9,
             "mean_temp_c": 19.2
           }
         },
@@ -341,45 +259,45 @@
           "lat": 38.58,
           "lon": -121.49,
           "grid_zone": "SMUD",
-          "gsi_historical": 0.489,
-          "gsi_current": 0.311,
-          "gsi_forecast": 0.311,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
+          "gsi_historical": 0.66,
+          "gsi_current": 0.498,
+          "gsi_forecast": 0.498,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.591,
+            "temp_anomaly": 0.541,
             "uhi": 0.42,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.996,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 2.14,
+            "temp_anomaly_c": 1.79,
             "uhi_intensity_c": 6.2,
-            "current_temp_c": 14.4,
-            "forecast_max_c": 16.3,
+            "current_temp_c": 13.0,
+            "forecast_max_c": 15.9,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              15.8,
-              14.6,
-              16.3,
-              12.1,
-              11.0,
-              11.7,
-              12.2
+              15.9,
+              14.9,
+              12.6,
+              10.7,
+              12.0,
+              12.0,
+              12.0
             ],
-            "normal_c": 32.5,
+            "normal_c": 32.9,
             "mean_temp_c": 34.7
           }
         },
@@ -387,43 +305,43 @@
           "lat": 32.72,
           "lon": -117.16,
           "grid_zone": "SDG&E",
-          "gsi_historical": 0.528,
-          "gsi_current": 0.456,
-          "gsi_forecast": 0.456,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
+          "gsi_historical": 0.715,
+          "gsi_current": 0.643,
+          "gsi_forecast": 0.643,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "HIGH",
+          "color_curr": "#f97316",
+          "level_fore": "HIGH",
+          "color_fore": "#f97316",
           "components": {
             "temp_anomaly": 0.24,
             "uhi": 1.0,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.996,
             "renew_shortfall": 0.625
           },
           "raw": {
             "temp_anomaly_c": -0.32,
             "uhi_intensity_c": 23.9,
-            "current_temp_c": 20.2,
-            "forecast_max_c": 20.3,
+            "current_temp_c": 14.8,
+            "forecast_max_c": 19.2,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              20.3,
-              19.0,
-              20.2,
-              19.4,
-              18.6,
-              18.2,
-              16.6
+              19.2,
+              18.9,
+              18.7,
+              18.4,
+              18.3,
+              18.1,
+              17.2
             ],
             "normal_c": 23.6,
             "mean_temp_c": 23.3
@@ -439,55 +357,14 @@
         40.0,
         -88.0
       ],
-      "gsi_mean": 0.522,
+      "gsi_mean": 0.512,
       "level": "MODERATE",
       "color": "#eab308",
       "zones": {
         "Minneapolis": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 44.98,
-          "lon": -93.27,
-          "grid_zone": "MISO-MN",
-          "gsi_historical": 0.692,
-          "gsi_current": 0.534,
-          "gsi_forecast": 0.534,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
-          "components": {
-            "temp_anomaly": 0.527,
-            "uhi": 0.65,
-            "reserve_margin": 0.926,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": 1.69,
-            "uhi_intensity_c": 8.5,
-            "current_temp_c": 2.0,
-            "forecast_max_c": 10.7,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              3.4,
-              7.4,
-              10.7,
-              7.2,
-              4.4,
-              4.8,
-              5.7
-            ],
-            "normal_c": 27.1,
-            "mean_temp_c": 28.8
-          }
+          "lon": -93.27
         },
         "Indianapolis": {
           "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
@@ -495,56 +372,15 @@
           "lon": -86.16
         },
         "New Orleans": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 29.95,
-          "lon": -90.07,
-          "grid_zone": "MISO-LA",
-          "gsi_historical": 0.699,
-          "gsi_current": 0.492,
-          "gsi_forecast": 0.504,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
-          "components": {
-            "temp_anomaly": 0.693,
-            "uhi": 0.48,
-            "reserve_margin": 0.926,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": 2.85,
-            "uhi_intensity_c": 6.8,
-            "current_temp_c": 13.9,
-            "forecast_max_c": 29.3,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              14.4,
-              16.1,
-              21.8,
-              22.8,
-              28.8,
-              28.3,
-              29.3
-            ],
-            "normal_c": 31.0,
-            "mean_temp_c": 33.9
-          }
+          "lon": -90.07
         },
         "Detroit": {
           "lat": 42.33,
           "lon": -83.05,
           "grid_zone": "MISO-MI",
-          "gsi_historical": 0.626,
+          "gsi_historical": 0.625,
           "gsi_current": 0.549,
           "gsi_forecast": 0.549,
           "level_hist": "HIGH",
@@ -554,33 +390,33 @@
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.257,
+            "temp_anomaly": 0.253,
             "uhi": 0.71,
             "reserve_margin": 0.926,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -0.2,
+            "temp_anomaly_c": -0.23,
             "uhi_intensity_c": 9.1,
-            "current_temp_c": 4.6,
-            "forecast_max_c": 12.1,
+            "current_temp_c": 2.1,
+            "forecast_max_c": 14.7,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              6.6,
-              2.9,
-              10.2,
-              12.1,
-              9.2,
-              10.8,
-              9.5
+              5.6,
+              8.1,
+              12.3,
+              11.5,
+              12.9,
+              14.7,
+              14.4
             ],
             "normal_c": 26.5,
             "mean_temp_c": 26.3
@@ -596,29 +432,193 @@
         38.0,
         -97.0
       ],
-      "gsi_mean": 0.5,
-      "level": "MODERATE",
-      "color": "#eab308",
+      "gsi_mean": 0.296,
+      "level": "LOW",
+      "color": "#22c55e",
       "zones": {
         "Kansas City": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 39.1,
-          "lon": -94.58
+          "lon": -94.58,
+          "grid_zone": "SPP-KS",
+          "gsi_historical": 0.441,
+          "gsi_current": 0.319,
+          "gsi_forecast": 0.319,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
+          "components": {
+            "temp_anomaly": 0.409,
+            "uhi": 0.45,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 0.86,
+            "uhi_intensity_c": 6.5,
+            "current_temp_c": 7.4,
+            "forecast_max_c": 19.0,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              13.7,
+              19.0,
+              15.3,
+              17.0,
+              17.4,
+              12.6,
+              7.2
+            ],
+            "normal_c": 30.4,
+            "mean_temp_c": 31.2
+          }
         },
         "Oklahoma City": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 35.47,
-          "lon": -97.52
+          "lon": -97.52,
+          "grid_zone": "SPP-OK",
+          "gsi_historical": 0.436,
+          "gsi_current": 0.301,
+          "gsi_forecast": 0.301,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
+          "components": {
+            "temp_anomaly": 0.45,
+            "uhi": 0.38,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 1.15,
+            "uhi_intensity_c": 5.8,
+            "current_temp_c": 9.1,
+            "forecast_max_c": 22.5,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              15.8,
+              20.4,
+              20.2,
+              18.5,
+              22.5,
+              16.5,
+              8.3
+            ],
+            "normal_c": 32.7,
+            "mean_temp_c": 33.8
+          }
         },
         "Omaha": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 41.26,
-          "lon": -95.94
+          "lon": -95.94,
+          "grid_zone": "SPP-NE",
+          "gsi_historical": 0.392,
+          "gsi_current": 0.286,
+          "gsi_forecast": 0.286,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
+          "components": {
+            "temp_anomaly": 0.353,
+            "uhi": 0.32,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 0.47,
+            "uhi_intensity_c": 5.2,
+            "current_temp_c": 5.8,
+            "forecast_max_c": 14.1,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              11.8,
+              13.7,
+              12.2,
+              14.1,
+              13.1,
+              8.9,
+              7.0
+            ],
+            "normal_c": 29.1,
+            "mean_temp_c": 29.6
+          }
         },
         "Wichita": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 37.69,
-          "lon": -97.34
+          "lon": -97.34,
+          "grid_zone": "SPP-KS",
+          "gsi_historical": 0.394,
+          "gsi_current": 0.279,
+          "gsi_forecast": 0.279,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
+          "components": {
+            "temp_anomaly": 0.384,
+            "uhi": 0.29,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 0.69,
+            "uhi_intensity_c": 4.9,
+            "current_temp_c": 6.2,
+            "forecast_max_c": 18.6,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              13.5,
+              18.0,
+              18.6,
+              16.8,
+              16.9,
+              13.5,
+              6.5
+            ],
+            "normal_c": 31.1,
+            "mean_temp_c": 31.8
+          }
         }
       }
     },
@@ -630,7 +630,7 @@
         42.5,
         -75.0
       ],
-      "gsi_mean": 0.392,
+      "gsi_mean": 0.357,
       "level": "MODERATE",
       "color": "#eab308",
       "zones": {
@@ -638,7 +638,7 @@
           "lat": 40.71,
           "lon": -74.01,
           "grid_zone": "NYC",
-          "gsi_historical": 0.545,
+          "gsi_historical": 0.541,
           "gsi_current": 0.456,
           "gsi_forecast": 0.456,
           "level_hist": "MODERATE",
@@ -648,35 +648,35 @@
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.294,
+            "temp_anomaly": 0.283,
             "uhi": 1.0,
             "reserve_margin": 0.375,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.06,
+            "temp_anomaly_c": -0.02,
             "uhi_intensity_c": 12.4,
-            "current_temp_c": 13.0,
-            "forecast_max_c": 13.7,
+            "current_temp_c": 4.5,
+            "forecast_max_c": 16.5,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              13.7,
-              7.5,
-              9.8,
-              12.9,
-              11.4,
-              11.3,
-              11.2
+              10.1,
+              8.6,
+              12.3,
+              12.5,
+              15.1,
+              12.5,
+              16.5
             ],
-            "normal_c": 27.7,
+            "normal_c": 27.8,
             "mean_temp_c": 27.8
           }
         },
@@ -684,7 +684,7 @@
           "lat": 42.89,
           "lon": -78.88,
           "grid_zone": "WEST",
-          "gsi_historical": 0.373,
+          "gsi_historical": 0.355,
           "gsi_current": 0.309,
           "gsi_forecast": 0.309,
           "level_hist": "MODERATE",
@@ -694,35 +694,35 @@
           "level_fore": "LOW",
           "color_fore": "#22c55e",
           "components": {
-            "temp_anomaly": 0.214,
+            "temp_anomaly": 0.153,
             "uhi": 0.41,
             "reserve_margin": 0.375,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -0.5,
+            "temp_anomaly_c": -0.93,
             "uhi_intensity_c": 6.1,
-            "current_temp_c": 5.8,
-            "forecast_max_c": 12.3,
+            "current_temp_c": 1.3,
+            "forecast_max_c": 14.4,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              8.8,
-              4.0,
-              8.7,
-              12.3,
-              8.1,
-              10.4,
-              10.5
+              5.1,
+              7.0,
+              13.0,
+              11.5,
+              12.8,
+              13.5,
+              14.4
             ],
-            "normal_c": 24.7,
+            "normal_c": 25.1,
             "mean_temp_c": 24.2
           }
         },
@@ -730,7 +730,7 @@
           "lat": 42.65,
           "lon": -73.75,
           "grid_zone": "CAPITAL",
-          "gsi_historical": 0.387,
+          "gsi_historical": 0.367,
           "gsi_current": 0.301,
           "gsi_forecast": 0.301,
           "level_hist": "MODERATE",
@@ -740,42 +740,83 @@
           "level_fore": "LOW",
           "color_fore": "#22c55e",
           "components": {
-            "temp_anomaly": 0.286,
+            "temp_anomaly": 0.22,
             "uhi": 0.38,
             "reserve_margin": 0.375,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.0,
+            "temp_anomaly_c": -0.46,
             "uhi_intensity_c": 5.8,
-            "current_temp_c": 9.0,
-            "forecast_max_c": 12.4,
+            "current_temp_c": 0.4,
+            "forecast_max_c": 10.7,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              10.6,
-              5.7,
-              8.1,
-              12.4,
-              12.3,
+              6.4,
               6.5,
-              7.1
+              10.0,
+              10.0,
+              10.7,
+              10.7,
+              9.8
             ],
-            "normal_c": 26.5,
+            "normal_c": 27.0,
             "mean_temp_c": 26.5
           }
         },
         "Long Island": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 40.79,
-          "lon": -73.13
+          "lon": -73.13,
+          "grid_zone": "LI",
+          "gsi_historical": 0.492,
+          "gsi_current": 0.361,
+          "gsi_forecast": 0.361,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
+          "components": {
+            "temp_anomaly": 0.437,
+            "uhi": 0.62,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 1.06,
+            "uhi_intensity_c": 8.2,
+            "current_temp_c": 3.2,
+            "forecast_max_c": 17.6,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              8.8,
+              8.4,
+              12.1,
+              13.3,
+              15.1,
+              12.5,
+              17.6
+            ],
+            "normal_c": 25.1,
+            "mean_temp_c": 26.2
+          }
         }
       }
     },
@@ -787,97 +828,56 @@
         43.5,
         -71.5
       ],
-      "gsi_mean": 0.514,
-      "level": "MODERATE",
-      "color": "#eab308",
+      "gsi_mean": 0.345,
+      "level": "LOW",
+      "color": "#22c55e",
       "zones": {
         "Boston": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 42.36,
-          "lon": -71.06,
-          "grid_zone": "NEMA",
-          "gsi_historical": 0.615,
-          "gsi_current": 0.561,
-          "gsi_forecast": 0.561,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "HIGH",
-          "color_curr": "#f97316",
-          "level_fore": "HIGH",
-          "color_fore": "#f97316",
-          "components": {
-            "temp_anomaly": 0.179,
-            "uhi": 0.67,
-            "reserve_margin": 1.0,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": -0.75,
-            "uhi_intensity_c": 8.7,
-            "current_temp_c": 13.6,
-            "forecast_max_c": 14.3,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              14.3,
-              5.6,
-              8.7,
-              12.7,
-              11.7,
-              7.4,
-              7.5
-            ],
-            "normal_c": 26.4,
-            "mean_temp_c": 25.7
-          }
+          "lon": -71.06
         },
         "Hartford": {
           "lat": 41.76,
           "lon": -72.68,
           "grid_zone": "CT",
-          "gsi_historical": 0.568,
-          "gsi_current": 0.504,
-          "gsi_forecast": 0.504,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
+          "gsi_historical": 0.381,
+          "gsi_current": 0.316,
+          "gsi_forecast": 0.316,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
           "components": {
             "temp_anomaly": 0.214,
             "uhi": 0.44,
-            "reserve_margin": 1.0,
+            "reserve_margin": 0.375,
             "renew_shortfall": 0.625
           },
           "raw": {
             "temp_anomaly_c": -0.5,
             "uhi_intensity_c": 6.4,
-            "current_temp_c": 13.3,
-            "forecast_max_c": 13.5,
+            "current_temp_c": 2.2,
+            "forecast_max_c": 13.0,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              13.5,
-              6.4,
-              9.7,
-              12.2,
-              10.7,
-              7.0,
-              8.3
+              8.4,
+              7.7,
+              12.4,
+              13.0,
+              9.8,
+              10.3,
+              12.3
             ],
             "normal_c": 27.5,
             "mean_temp_c": 27.0
@@ -887,52 +887,93 @@
           "lat": 41.82,
           "lon": -71.42,
           "grid_zone": "RI",
-          "gsi_historical": 0.577,
-          "gsi_current": 0.491,
-          "gsi_forecast": 0.491,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
+          "gsi_historical": 0.365,
+          "gsi_current": 0.304,
+          "gsi_forecast": 0.304,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
           "components": {
-            "temp_anomaly": 0.286,
+            "temp_anomaly": 0.204,
             "uhi": 0.39,
-            "reserve_margin": 1.0,
+            "reserve_margin": 0.375,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.0,
+            "temp_anomaly_c": -0.57,
             "uhi_intensity_c": 5.9,
-            "current_temp_c": 13.8,
-            "forecast_max_c": 14.4,
+            "current_temp_c": 0.8,
+            "forecast_max_c": 15.2,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              14.4,
-              5.9,
-              8.9,
-              12.7,
-              10.0,
-              6.8,
-              8.0
+              7.6,
+              6.5,
+              12.6,
+              12.4,
+              9.0,
+              9.8,
+              15.2
             ],
-            "normal_c": 26.0,
+            "normal_c": 26.6,
             "mean_temp_c": 26.0
           }
         },
         "Portland ME": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 43.66,
-          "lon": -70.26
+          "lon": -70.26,
+          "grid_zone": "ME",
+          "gsi_historical": 0.347,
+          "gsi_current": 0.261,
+          "gsi_forecast": 0.261,
+          "level_hist": "LOW",
+          "color_hist": "#22c55e",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
+          "components": {
+            "temp_anomaly": 0.286,
+            "uhi": 0.22,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 0.0,
+            "uhi_intensity_c": 4.2,
+            "current_temp_c": -0.0,
+            "forecast_max_c": 11.0,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              4.8,
+              6.0,
+              11.0,
+              9.2,
+              7.3,
+              7.0,
+              10.3
+            ],
+            "normal_c": 23.8,
+            "mean_temp_c": 23.8
+          }
         }
       }
     },
@@ -952,7 +993,7 @@
           "lat": 33.75,
           "lon": -84.39,
           "grid_zone": "GA",
-          "gsi_historical": 0.518,
+          "gsi_historical": 0.525,
           "gsi_current": 0.418,
           "gsi_forecast": 0.418,
           "level_hist": "MODERATE",
@@ -962,35 +1003,35 @@
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.334,
+            "temp_anomaly": 0.357,
             "uhi": 0.58,
             "reserve_margin": 0.598,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.34,
+            "temp_anomaly_c": 0.5,
             "uhi_intensity_c": 7.8,
-            "current_temp_c": 11.1,
-            "forecast_max_c": 20.2,
+            "current_temp_c": 9.2,
+            "forecast_max_c": 20.3,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              13.4,
-              13.1,
-              18.0,
-              18.1,
-              15.5,
-              19.2,
-              20.2
+              17.2,
+              16.8,
+              17.6,
+              16.6,
+              19.6,
+              20.3,
+              20.3
             ],
-            "normal_c": 30.8,
+            "normal_c": 30.7,
             "mean_temp_c": 31.2
           }
         },
@@ -1016,25 +1057,25 @@
           "raw": {
             "temp_anomaly_c": 0.13,
             "uhi_intensity_c": 6.9,
-            "current_temp_c": 9.9,
-            "forecast_max_c": 21.1,
+            "current_temp_c": 8.1,
+            "forecast_max_c": 21.8,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              10.3,
-              13.4,
-              18.6,
-              19.8,
-              19.1,
+              16.8,
+              16.9,
+              20.0,
+              21.8,
+              21.8,
               21.1,
-              20.7
+              19.8
             ],
             "normal_c": 31.9,
             "mean_temp_c": 32.0
@@ -1044,7 +1085,7 @@
           "lat": 32.08,
           "lon": -81.1,
           "grid_zone": "GA",
-          "gsi_historical": 0.444,
+          "gsi_historical": 0.53,
           "gsi_current": 0.358,
           "gsi_forecast": 0.358,
           "level_hist": "MODERATE",
@@ -1054,35 +1095,35 @@
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.286,
+            "temp_anomaly": 0.571,
             "uhi": 0.34,
             "reserve_margin": 0.598,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.0,
+            "temp_anomaly_c": 2.0,
             "uhi_intensity_c": 5.4,
-            "current_temp_c": 16.9,
-            "forecast_max_c": 26.5,
+            "current_temp_c": 13.3,
+            "forecast_max_c": 26.2,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              19.2,
-              17.9,
-              22.3,
-              23.8,
-              24.5,
-              25.2,
-              26.5
+              17.7,
+              18.5,
+              21.8,
+              23.1,
+              24.7,
+              25.0,
+              26.2
             ],
-            "normal_c": 32.1,
+            "normal_c": 30.1,
             "mean_temp_c": 32.1
           }
         },
@@ -1101,7 +1142,7 @@
         27.5,
         -81.5
       ],
-      "gsi_mean": 0.427,
+      "gsi_mean": 0.466,
       "level": "MODERATE",
       "color": "#eab308",
       "zones": {
@@ -1109,9 +1150,9 @@
           "lat": 25.77,
           "lon": -80.19,
           "grid_zone": "FPL-SE",
-          "gsi_historical": 0.57,
+          "gsi_historical": 0.583,
           "gsi_current": 0.433,
-          "gsi_forecast": 0.433,
+          "gsi_forecast": 0.446,
           "level_hist": "HIGH",
           "color_hist": "#f97316",
           "level_curr": "MODERATE",
@@ -1119,137 +1160,55 @@
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.457,
+            "temp_anomaly": 0.501,
             "uhi": 0.52,
             "reserve_margin": 0.697,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 1.2,
+            "temp_anomaly_c": 1.51,
             "uhi_intensity_c": 7.2,
-            "current_temp_c": 26.6,
-            "forecast_max_c": 27.5,
+            "current_temp_c": 24.1,
+            "forecast_max_c": 28.1,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
+              28.1,
               27.0,
-              26.4,
-              27.2,
-              27.5,
+              28.0,
+              27.6,
+              27.6,
               27.4,
-              27.2,
-              27.1
+              27.6
             ],
-            "normal_c": 30.2,
+            "normal_c": 29.8,
             "mean_temp_c": 31.4
           }
         },
         "Orlando": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 28.54,
-          "lon": -81.38,
-          "grid_zone": "FPL-C",
-          "gsi_historical": 0.552,
-          "gsi_current": 0.405,
-          "gsi_forecast": 0.44,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
-          "components": {
-            "temp_anomaly": 0.49,
-            "uhi": 0.41,
-            "reserve_margin": 0.697,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": 1.43,
-            "uhi_intensity_c": 6.1,
-            "current_temp_c": 24.4,
-            "forecast_max_c": 30.4,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              24.5,
-              22.7,
-              27.7,
-              27.7,
-              29.4,
-              30.4,
-              29.3
-            ],
-            "normal_c": 31.6,
-            "mean_temp_c": 33.0
-          }
+          "lon": -81.38
         },
         "Tampa": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 27.95,
-          "lon": -82.46,
-          "grid_zone": "TECO",
-          "gsi_historical": 0.576,
-          "gsi_current": 0.398,
-          "gsi_forecast": 0.449,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
-          "components": {
-            "temp_anomaly": 0.594,
-            "uhi": 0.38,
-            "reserve_margin": 0.697,
-            "renew_shortfall": 0.625
-          },
-          "raw": {
-            "temp_anomaly_c": 2.16,
-            "uhi_intensity_c": 5.8,
-            "current_temp_c": 24.2,
-            "forecast_max_c": 29.9,
-            "forecast_dates": [
-              "2026-11-30",
-              "2026-12-01",
-              "2026-12-02",
-              "2026-12-03",
-              "2026-12-04",
-              "2026-12-05",
-              "2026-12-06"
-            ],
-            "forecast_temps": [
-              24.7,
-              22.8,
-              27.0,
-              28.3,
-              29.9,
-              29.3,
-              29.1
-            ],
-            "normal_c": 30.7,
-            "mean_temp_c": 32.8
-          }
+          "lon": -82.46
         },
         "Jacksonville": {
           "lat": 30.33,
           "lon": -81.66,
           "grid_zone": "JEA",
-          "gsi_historical": 0.465,
+          "gsi_historical": 0.51,
           "gsi_current": 0.385,
-          "gsi_forecast": 0.385,
+          "gsi_forecast": 0.42,
           "level_hist": "MODERATE",
           "color_hist": "#eab308",
           "level_curr": "MODERATE",
@@ -1257,35 +1216,35 @@
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.264,
+            "temp_anomaly": 0.414,
             "uhi": 0.33,
             "reserve_margin": 0.697,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -0.15,
+            "temp_anomaly_c": 0.9,
             "uhi_intensity_c": 5.3,
-            "current_temp_c": 17.8,
-            "forecast_max_c": 29.1,
+            "current_temp_c": 14.9,
+            "forecast_max_c": 29.8,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              21.1,
-              19.9,
-              24.5,
-              26.5,
-              28.8,
-              29.1,
-              28.4
+              19.4,
+              20.3,
+              25.8,
+              29.8,
+              29.8,
+              29.5,
+              28.9
             ],
-            "normal_c": 32.1,
+            "normal_c": 31.0,
             "mean_temp_c": 31.9
           }
         }
@@ -1299,53 +1258,53 @@
         35.5,
         -80.0
       ],
-      "gsi_mean": 0.315,
-      "level": "LOW",
-      "color": "#22c55e",
+      "gsi_mean": 0.408,
+      "level": "MODERATE",
+      "color": "#eab308",
       "zones": {
         "Charlotte": {
           "lat": 35.23,
           "lon": -80.84,
           "grid_zone": "DUK-NC",
-          "gsi_historical": 0.41,
-          "gsi_current": 0.341,
-          "gsi_forecast": 0.341,
+          "gsi_historical": 0.478,
+          "gsi_current": 0.434,
+          "gsi_forecast": 0.434,
           "level_hist": "MODERATE",
           "color_hist": "#eab308",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.23,
+            "temp_anomaly": 0.146,
             "uhi": 0.54,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.684,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -0.39,
+            "temp_anomaly_c": -0.98,
             "uhi_intensity_c": 7.4,
-            "current_temp_c": 16.0,
-            "forecast_max_c": 20.4,
+            "current_temp_c": 5.6,
+            "forecast_max_c": 22.2,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              16.2,
-              11.2,
-              15.7,
-              18.1,
-              19.5,
-              20.4,
-              19.8
+              14.4,
+              15.6,
+              16.7,
+              17.1,
+              20.7,
+              20.9,
+              22.2
             ],
-            "normal_c": 31.1,
+            "normal_c": 31.7,
             "mean_temp_c": 30.7
           }
         },
@@ -1353,43 +1312,43 @@
           "lat": 35.78,
           "lon": -78.64,
           "grid_zone": "DUK-NC",
-          "gsi_historical": 0.409,
-          "gsi_current": 0.326,
-          "gsi_forecast": 0.326,
+          "gsi_historical": 0.505,
+          "gsi_current": 0.419,
+          "gsi_forecast": 0.419,
           "level_hist": "MODERATE",
           "color_hist": "#eab308",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.276,
+            "temp_anomaly": 0.286,
             "uhi": 0.48,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.684,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -0.07,
+            "temp_anomaly_c": 0.0,
             "uhi_intensity_c": 6.8,
-            "current_temp_c": 16.6,
-            "forecast_max_c": 21.2,
+            "current_temp_c": 4.1,
+            "forecast_max_c": 24.0,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              17.1,
-              10.3,
-              15.7,
-              18.6,
-              19.9,
-              21.2,
-              20.5
+              12.3,
+              12.8,
+              18.5,
+              18.5,
+              22.3,
+              21.9,
+              24.0
             ],
             "normal_c": 31.3,
             "mean_temp_c": 31.3
@@ -1399,43 +1358,43 @@
           "lat": 36.07,
           "lon": -79.79,
           "grid_zone": "DUK-NC",
-          "gsi_historical": 0.393,
-          "gsi_current": 0.304,
-          "gsi_forecast": 0.304,
+          "gsi_historical": 0.485,
+          "gsi_current": 0.396,
+          "gsi_forecast": 0.396,
           "level_hist": "MODERATE",
           "color_hist": "#eab308",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
           "components": {
             "temp_anomaly": 0.297,
             "uhi": 0.39,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.684,
             "renew_shortfall": 0.625
           },
           "raw": {
             "temp_anomaly_c": 0.08,
             "uhi_intensity_c": 5.9,
-            "current_temp_c": 14.1,
-            "forecast_max_c": 21.2,
+            "current_temp_c": 4.9,
+            "forecast_max_c": 20.5,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              14.6,
-              9.5,
+              12.2,
+              14.8,
+              17.0,
               15.1,
-              18.3,
-              19.8,
-              21.2,
-              19.3
+              20.5,
+              20.4,
+              20.2
             ],
             "normal_c": 30.1,
             "mean_temp_c": 30.2
@@ -1445,45 +1404,45 @@
           "lat": 34.0,
           "lon": -81.03,
           "grid_zone": "DUK-SC",
-          "gsi_historical": 0.32,
-          "gsi_current": 0.289,
-          "gsi_forecast": 0.289,
-          "level_hist": "LOW",
-          "color_hist": "#22c55e",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
+          "gsi_historical": 0.482,
+          "gsi_current": 0.381,
+          "gsi_forecast": 0.381,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.106,
+            "temp_anomaly": 0.337,
             "uhi": 0.33,
-            "reserve_margin": 0.375,
+            "reserve_margin": 0.684,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -1.26,
+            "temp_anomaly_c": 0.36,
             "uhi_intensity_c": 5.3,
-            "current_temp_c": 18.6,
-            "forecast_max_c": 24.3,
+            "current_temp_c": 8.5,
+            "forecast_max_c": 25.0,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              18.8,
-              14.7,
-              18.6,
-              19.5,
-              22.3,
-              22.6,
-              24.3
+              16.8,
+              17.6,
+              18.7,
+              18.1,
+              25.0,
+              24.0,
+              23.3
             ],
-            "normal_c": 33.2,
+            "normal_c": 31.6,
             "mean_temp_c": 31.9
           }
         }
@@ -1497,24 +1456,65 @@
         41.0,
         -111.0
       ],
-      "gsi_mean": 0.507,
-      "level": "MODERATE",
-      "color": "#eab308",
+      "gsi_mean": 0.334,
+      "level": "LOW",
+      "color": "#22c55e",
       "zones": {
         "Salt Lake City": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 40.76,
-          "lon": -111.89
+          "lon": -111.89,
+          "grid_zone": "PACE-UT",
+          "gsi_historical": 0.474,
+          "gsi_current": 0.386,
+          "gsi_forecast": 0.386,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
+          "components": {
+            "temp_anomaly": 0.291,
+            "uhi": 0.72,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 0.04,
+            "uhi_intensity_c": 9.2,
+            "current_temp_c": 7.0,
+            "forecast_max_c": 14.7,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              14.7,
+              9.6,
+              12.2,
+              8.7,
+              3.4,
+              3.0,
+              2.2
+            ],
+            "normal_c": 30.8,
+            "mean_temp_c": 30.8
+          }
         },
         "Denver": {
           "lat": 39.74,
           "lon": -104.98,
           "grid_zone": "PACE-CO",
-          "gsi_historical": 0.638,
-          "gsi_current": 0.536,
-          "gsi_forecast": 0.536,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
+          "gsi_historical": 0.46,
+          "gsi_current": 0.359,
+          "gsi_forecast": 0.359,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
           "level_curr": "MODERATE",
           "color_curr": "#eab308",
           "level_fore": "MODERATE",
@@ -1522,31 +1522,31 @@
           "components": {
             "temp_anomaly": 0.339,
             "uhi": 0.61,
-            "reserve_margin": 0.966,
+            "reserve_margin": 0.375,
             "renew_shortfall": 0.625
           },
           "raw": {
             "temp_anomaly_c": 0.37,
             "uhi_intensity_c": 8.1,
-            "current_temp_c": 13.8,
-            "forecast_max_c": 16.2,
+            "current_temp_c": 6.8,
+            "forecast_max_c": 15.0,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              16.2,
-              15.5,
-              11.8,
-              8.5,
+              15.0,
+              12.1,
               9.1,
-              7.8,
-              0.7
+              8.3,
+              2.0,
+              -0.5,
+              0.1
             ],
             "normal_c": 28.1,
             "mean_temp_c": 28.5
@@ -1556,52 +1556,93 @@
           "lat": 43.62,
           "lon": -116.2,
           "grid_zone": "PACE-ID",
-          "gsi_historical": 0.638,
-          "gsi_current": 0.494,
-          "gsi_forecast": 0.494,
-          "level_hist": "HIGH",
-          "color_hist": "#f97316",
-          "level_curr": "MODERATE",
-          "color_curr": "#eab308",
-          "level_fore": "MODERATE",
-          "color_fore": "#eab308",
+          "gsi_historical": 0.46,
+          "gsi_current": 0.316,
+          "gsi_forecast": 0.316,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
           "components": {
             "temp_anomaly": 0.48,
             "uhi": 0.44,
-            "reserve_margin": 0.966,
+            "reserve_margin": 0.375,
             "renew_shortfall": 0.625
           },
           "raw": {
             "temp_anomaly_c": 1.36,
             "uhi_intensity_c": 6.4,
-            "current_temp_c": 9.8,
-            "forecast_max_c": 11.9,
+            "current_temp_c": 7.9,
+            "forecast_max_c": 10.8,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              11.5,
-              8.7,
-              9.5,
-              11.9,
+              10.8,
               7.5,
-              6.2,
-              5.3
+              10.2,
+              6.5,
+              6.3,
+              5.6,
+              4.1
             ],
             "normal_c": 30.1,
             "mean_temp_c": 31.5
           }
         },
         "Cheyenne": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 41.14,
-          "lon": -104.82
+          "lon": -104.82,
+          "grid_zone": "PACE-WY",
+          "gsi_historical": 0.362,
+          "gsi_current": 0.276,
+          "gsi_forecast": 0.276,
+          "level_hist": "MODERATE",
+          "color_hist": "#eab308",
+          "level_curr": "LOW",
+          "color_curr": "#22c55e",
+          "level_fore": "LOW",
+          "color_fore": "#22c55e",
+          "components": {
+            "temp_anomaly": 0.286,
+            "uhi": 0.28,
+            "reserve_margin": 0.375,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 0.0,
+            "uhi_intensity_c": 4.8,
+            "current_temp_c": 2.3,
+            "forecast_max_c": 12.1,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              11.4,
+              12.1,
+              7.5,
+              7.7,
+              0.0,
+              -2.4,
+              -0.9
+            ],
+            "normal_c": 25.3,
+            "mean_temp_c": 25.3
+          }
         }
       }
     },
@@ -1613,7 +1654,7 @@
         45.5,
         -122.5
       ],
-      "gsi_mean": 0.448,
+      "gsi_mean": 0.497,
       "level": "MODERATE",
       "color": "#eab308",
       "zones": {
@@ -1623,60 +1664,101 @@
           "lon": -122.68
         },
         "Seattle": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 47.61,
-          "lon": -122.33
-        },
-        "Eugene": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
-          "lat": 44.05,
-          "lon": -123.09
-        },
-        "Spokane": {
-          "lat": 47.66,
-          "lon": -117.43,
+          "lon": -122.33,
           "grid_zone": "PACW-WA",
-          "gsi_historical": 0.471,
-          "gsi_current": 0.291,
-          "gsi_forecast": 0.291,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
+          "gsi_historical": 0.683,
+          "gsi_current": 0.516,
+          "gsi_forecast": 0.516,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.599,
-            "uhi": 0.34,
-            "reserve_margin": 0.375,
+            "temp_anomaly": 0.557,
+            "uhi": 0.49,
+            "reserve_margin": 1.0,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 2.19,
-            "uhi_intensity_c": 5.4,
-            "current_temp_c": 5.6,
-            "forecast_max_c": 7.9,
+            "temp_anomaly_c": 1.9,
+            "uhi_intensity_c": 6.9,
+            "current_temp_c": 8.1,
+            "forecast_max_c": 9.3,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
+              9.3,
+              8.1,
+              6.6,
               7.9,
-              7.3,
-              6.8,
-              5.3,
-              5.7,
-              5.0,
-              4.7
+              8.3,
+              7.0,
+              6.5
             ],
-            "normal_c": 27.1,
-            "mean_temp_c": 29.3
+            "normal_c": 22.3,
+            "mean_temp_c": 24.2
           }
+        },
+        "Eugene": {
+          "lat": 44.05,
+          "lon": -123.09,
+          "grid_zone": "PACW-OR",
+          "gsi_historical": 0.738,
+          "gsi_current": 0.471,
+          "gsi_forecast": 0.471,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
+          "components": {
+            "temp_anomaly": 0.89,
+            "uhi": 0.31,
+            "reserve_margin": 1.0,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": 4.23,
+            "uhi_intensity_c": 5.1,
+            "current_temp_c": 7.0,
+            "forecast_max_c": 10.9,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              10.9,
+              8.8,
+              9.5,
+              8.2,
+              9.7,
+              7.9,
+              5.6
+            ],
+            "normal_c": 24.4,
+            "mean_temp_c": 28.7
+          }
+        },
+        "Spokane": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
+          "lat": 47.66,
+          "lon": -117.43
         }
       }
     },
@@ -1688,109 +1770,150 @@
         36.5,
         -92.0
       ],
-      "gsi_mean": 0.407,
+      "gsi_mean": 0.482,
       "level": "MODERATE",
       "color": "#eab308",
       "zones": {
         "St. Louis": {
+          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 38.63,
-          "lon": -90.2,
+          "lon": -90.2
+        },
+        "Springfield MO": {
+          "lat": 37.21,
+          "lon": -93.29,
           "grid_zone": "AECI-MO",
-          "gsi_historical": 0.472,
-          "gsi_current": 0.354,
-          "gsi_forecast": 0.354,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
+          "gsi_historical": 0.637,
+          "gsi_current": 0.476,
+          "gsi_forecast": 0.476,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
           "level_curr": "MODERATE",
           "color_curr": "#eab308",
           "level_fore": "MODERATE",
           "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.396,
-            "uhi": 0.59,
-            "reserve_margin": 0.375,
+            "temp_anomaly": 0.537,
+            "uhi": 0.33,
+            "reserve_margin": 1.0,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": 0.77,
-            "uhi_intensity_c": 7.9,
-            "current_temp_c": 6.0,
-            "forecast_max_c": 19.1,
+            "temp_anomaly_c": 1.76,
+            "uhi_intensity_c": 5.3,
+            "current_temp_c": 7.7,
+            "forecast_max_c": 20.6,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              6.4,
-              8.8,
-              16.4,
-              18.2,
-              19.1,
-              16.4,
-              13.5
+              16.6,
+              20.6,
+              17.5,
+              18.0,
+              19.8,
+              18.6,
+              7.9
             ],
-            "normal_c": 30.0,
-            "mean_temp_c": 30.8
+            "normal_c": 29.8,
+            "mean_temp_c": 31.5
           }
         },
-        "Springfield MO": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
-          "lat": 37.21,
-          "lon": -93.29
-        },
         "Little Rock": {
-          "error": "HTTPSConnectionPool(host='archive-api.open-meteo.com', port=443): Read timed out. (read timeout=20)",
           "lat": 34.75,
-          "lon": -92.29
+          "lon": -92.29,
+          "grid_zone": "AECI-AR",
+          "gsi_historical": 0.554,
+          "gsi_current": 0.486,
+          "gsi_forecast": 0.486,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
+          "components": {
+            "temp_anomaly": 0.224,
+            "uhi": 0.37,
+            "reserve_margin": 1.0,
+            "renew_shortfall": 0.625
+          },
+          "raw": {
+            "temp_anomaly_c": -0.43,
+            "uhi_intensity_c": 5.7,
+            "current_temp_c": 10.2,
+            "forecast_max_c": 24.8,
+            "forecast_dates": [
+              "2026-12-01",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-05",
+              "2026-12-06",
+              "2026-12-07"
+            ],
+            "forecast_temps": [
+              18.9,
+              20.2,
+              15.8,
+              24.0,
+              24.8,
+              24.4,
+              13.3
+            ],
+            "normal_c": 33.8,
+            "mean_temp_c": 33.4
+          }
         },
         "Cape Girardeau": {
           "lat": 37.31,
           "lon": -89.52,
           "grid_zone": "AECI-MO",
-          "gsi_historical": 0.361,
-          "gsi_current": 0.276,
-          "gsi_forecast": 0.276,
-          "level_hist": "MODERATE",
-          "color_hist": "#eab308",
-          "level_curr": "LOW",
-          "color_curr": "#22c55e",
-          "level_fore": "LOW",
-          "color_fore": "#22c55e",
+          "gsi_historical": 0.609,
+          "gsi_current": 0.464,
+          "gsi_forecast": 0.464,
+          "level_hist": "HIGH",
+          "color_hist": "#f97316",
+          "level_curr": "MODERATE",
+          "color_curr": "#eab308",
+          "level_fore": "MODERATE",
+          "color_fore": "#eab308",
           "components": {
-            "temp_anomaly": 0.283,
+            "temp_anomaly": 0.483,
             "uhi": 0.28,
-            "reserve_margin": 0.375,
+            "reserve_margin": 1.0,
             "renew_shortfall": 0.625
           },
           "raw": {
-            "temp_anomaly_c": -0.02,
+            "temp_anomaly_c": 1.38,
             "uhi_intensity_c": 4.8,
-            "current_temp_c": 6.7,
-            "forecast_max_c": 21.0,
+            "current_temp_c": 7.2,
+            "forecast_max_c": 20.4,
             "forecast_dates": [
-              "2026-11-30",
               "2026-12-01",
               "2026-12-02",
               "2026-12-03",
               "2026-12-04",
               "2026-12-05",
-              "2026-12-06"
+              "2026-12-06",
+              "2026-12-07"
             ],
             "forecast_temps": [
-              7.2,
-              7.8,
-              16.2,
-              17.9,
-              21.0,
-              16.6,
-              18.4
+              12.5,
+              13.3,
+              17.3,
+              20.1,
+              19.4,
+              20.4,
+              12.0
             ],
-            "normal_c": 30.9,
+            "normal_c": 29.5,
             "mean_temp_c": 30.9
           }
         }
